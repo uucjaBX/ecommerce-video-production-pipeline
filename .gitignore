@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+output/
+分镜与口播表.csv
+参考图提示词清单.csv
+素材归档清单.csv
+千川投放素材台账.csv
